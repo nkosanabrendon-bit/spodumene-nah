@@ -1,0 +1,4 @@
+paper,year,ore,temperature_C,NaOH_amount,time_h,method,Li_recovery_percent,solids_reported,checked_in_full_paper
+Penn State NaOH roasting,,alpha-spodumene,318,check paper,check paper,roast then water leach,over 99 (two-stage),LiNaSiO4 (water soluble),no
+Xing et al autoclave,,alpha-spodumene,250,strong NaOH solution (check),2,autoclave,95 to 96,check paper,no
+Murdoch thesis caustic autoclave,,alpha-spodumene,300 (573 K),14 M,check paper,autoclave,over 40 (optimal),sodium silicate (byproduct),no
