@@ -29,6 +29,7 @@ REACTIONS = {
     "A: spodumene + NaOH -> LiOH + NaAlSiO4 + Na2SiO3 + water": (["LiAlSi2O6", "NaOH"], ["LiOH", "NaAlSiO4", "Na2SiO3", "H2O"]),
     "B: spodumene + NaOH -> Li2SiO3 + NaAlSiO4 + Na2SiO3 + water": (["LiAlSi2O6", "NaOH"], ["Li2SiO3", "NaAlSiO4", "Na2SiO3", "H2O"]),
     "C: spodumene + NaOH -> Li3NaSiO4 + NaAlSiO4 + Na2SiO3 + water": (["LiAlSi2O6", "NaOH"], ["Li3NaSiO4", "NaAlSiO4", "Na2SiO3", "H2O"]),
+    "D: spodumene + NaOH -> Li2SiO3 + hydroxysodalite + Na2SiO3 + water": (["LiAlSi2O6", "NaOH"], ["Li2SiO3", "Na4Al3Si3HO13", "Na2SiO3", "H2O"]),
 }
 
 

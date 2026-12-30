@@ -1,5 +1,5 @@
-NaAlSiO4_entry,form,A,B,C
-mp-560334,orthorhombic Pca2_1 (lowest energy),-1.749,-1.588,-1.776
-mp-667374,hexagonal P6_1,-1.697,-1.537,-1.725
-mp-8351,cubic P2_13,-1.667,-1.506,-1.694
-mp-1198056,hexagonal P6_3 (nepheline type),-1.647,-1.487,-1.675
+NaAlSiO4_entry,form,A,B,C,D
+mp-560334,orthorhombic Pca2_1 (lowest energy),-1.749,-1.588,-1.776,-1.679
+mp-667374,hexagonal P6_1,-1.697,-1.537,-1.725,-1.679
+mp-8351,cubic P2_13,-1.667,-1.506,-1.694,-1.679
+mp-1198056,hexagonal P6_3 (nepheline type),-1.647,-1.487,-1.675,-1.679
